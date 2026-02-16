@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bistro Amour</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="am">
+    <nav class="navbar">
+      <a id="logo">Bistro Amour.in</a>
+      <div class="nav-links">
+        <button class="nav-button" onclick="showPage('menu-section')">Menu</button>
+        <button class="nav-button" onclick="showPage('cart-rating-wrapper')">My Cart & Ratings</button>
+        <button class="nav-button" onclick="showPage('contact-us-section')">Contact Us</button>
+        <button class="nav-button" onclick="showPage('about-us-section')">About Us</button>
+      </div>
+      <div class="search-box">
+        <input placeholder="Search Bistro Amour.in">
+        <button>Search</button>
+      </div>
+    </nav>
+    <h1>Welcome To <br> Bistro Amour</h1>
+  </div>
+
+  <!-- MENU -->
+  <h2>Menu</h2>
+  <div id="menu-section" class="container">
+    <div class="item"><img src="pancake.jpg" alt="food" class="hover-effect"><h3>Pancake</h3><p class="price">200rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="pastry.jpg" alt="food" class="hover-effect"><h3>Pastry</h3><p class="price">150rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="pasta.jpg" alt="food" class="hover-effect"><h3>Pasta</h3><p class="price">300rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="pizza.jpg" alt="food" class="hover-effect"><h3>Pizza</h3><p class="price">450rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="burger.webp" alt="food" class="hover-effect"><h3>Burger</h3><p class="price">200rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="mocktail.jpg" alt="food" class="hover-effect"><h3>Mocktail</h3><p class="price">180rs</p><button id="add-to-cart">Add to Cart</button></div>
+    <div class="item"><img src="coffee.jpg" alt="food" class="hover-effect"><h3>Coffee</h3><p class="price">260rs</p><button id="add-to-cart">Add to Cart</button></div>
+  </div>
+
+  <!-- ABOUT -->
+  <div id="about-us-section" class="about">
+    <div class="about-text">
+      <h2>About-Us</h2> 
+      <p>Welcome to Bistro Amour, where passion for food meets exceptional hospitality...</p>
+    </div>
+    <div class="about-img"><img src="res.jpeg" alt="res"></div>
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact-us-section" class="contact-us-container">
+    <h2>Contact-Us</h2>
+    <form>
+      <label for="name">Name:</label><input type="text" id="name">
+      <label for="email">Email:</label><input type="text" id="email">
+      <label for="phone">Phone:</label><input type="text" id="phone">
+      <label for="message">Message:</label><textarea id="message"></textarea>
+      <input type="submit" value="Send Message">
+    </form>
+    <div class="Contact-info">
+      <h2>Get In Touch</h2>
+      <p>Address: BuxiBazar, PoliceLine, Cuttack</p>
+      <p>Phone: 6370-302-419</p>
+      <p>Email: info@restaurant.com</p>
+    </div>
+  </div>
+
+  <!-- CART & RATINGS -->
+  <div class="cart-rating-wrapper">
+    <div id="cart-section" class="cart-container">
+      <h2>My Cart</h2>
+      <table id="cart-table">
+        <tr>
+          <th>Product</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </table>
+      <div class="cart-summary">
+        <p>Total: Rs 0.00</p>
+      </div>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+
+    <div class="rating-section-wrapper">
+      <h2>Ratings</h2>
+      <div class="rating">
+        <span class="star" data-rating="1">&#9733;</span>
+        <span class="star" data-rating="2">&#9733;</span>
+        <span class="star" data-rating="3">&#9733;</span>
+        <span class="star" data-rating="4">&#9733;</span>
+        <span class="star" data-rating="5">&#9733;</span>
+      </div>
+      <button class="submit">Submit</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

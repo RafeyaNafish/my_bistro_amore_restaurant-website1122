@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: 'Segoe UI', sans-serif;
+  color: azure;
+}
+
+/* HERO */
+.am {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(cheesecake.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5%;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.nav-button {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+h1 {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 100px;
+  text-align: center;
+  padding-top: 200px;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+}
+/* MENU GRID */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.item { text-align: center; width: 200px; }
+.item img { width: 180px; height: 180px; border-radius: 10px; }
+
+/* ABOUT US - VERTICAL STACKED (As in your previous good version) */
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 60px 10%;
+  gap: 30px;
+}
+.about-img img { max-width: 500px; border-radius: 15px; }
+
+/* CONTACT GRID (Side by Side) */
+.contact-us-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 60px 10%;
+}
+.contact-us-container h2 { grid-column: 1 / -1; text-align: center; }
+form { display: flex; flex-direction: column; }
+form input, form textarea { background: #1a1a1a; color: white; border: 1px solid #333; padding: 10px; margin-bottom: 10px; }
+
+/* CART & RATINGS SIDE-BY-SIDE */
+.cart-rating-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 10%;
+}
+
+.cart-container, .rating-section-wrapper {
+  flex: 1;
+  background-color: #0a0a0a;
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid #222;
+  text-align: center;
+}
+
+#cart-table { width: 100%; border-collapse: collapse; }
+#cart-table th, #cart-table td { border-bottom: 1px solid #333; padding: 10px; }
+
+.star { font-size: 40px; color: #444; cursor: pointer; }
+.submit, #checkout-btn, #add-to-cart { 
+  background: #e67e22; 
+  color: white; 
+  padding: 10px 30px; 
+  border: none; 
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* RESPONSIVE */
+/* RESPONSIVE FIX — MINIMAL */
+@media (max-width: 900px) {
+  .cart-rating-wrapper {
+    flex-direction: column;
+  }
+
+  .contact-us-container {
+    grid-template-columns: 1fr;
+  }
+}
